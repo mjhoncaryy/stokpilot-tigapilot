@@ -157,3 +157,4 @@ Kode StokPilot dirilis di bawah **MIT License** (`LICENSE`). Dependensi pihak ke
 ---
 
 **Status & pembagian kerja:** lihat `docs/STATUS.md` (apa yang selesai, apa yang menunggu Mikel/Yaris) dan `docs/DECISIONS.md`. Draf README ini disusun Ihsan; **Mikel** memfinalisasi bagian deployment, hasil evaluasi (`docs/EVAL_RESULTS.md`), dan tautan publik.
+ 
